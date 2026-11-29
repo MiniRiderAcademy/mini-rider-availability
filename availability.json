@@ -1,0 +1,380 @@
+{
+ "updated": "2026-11-29T11:53-05:00",
+ "updated_label": "November 29, 2026 at 11:53 am",
+ "instructors": {
+  "4798accd-5e91-47c9-af54-1035dd91f55f": [
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-06",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-29",
+   "2026-12-30",
+   "2027-01-03",
+   "2027-01-06",
+   "2027-01-07",
+   "2027-01-10"
+  ],
+  "20751365-5bca-4f87-97a9-a365c0b04052": [
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-06",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-16",
+   "2026-12-17",
+   "2027-01-06",
+   "2027-01-07",
+   "2027-01-10"
+  ],
+  "bde2bc02-7669-458c-a448-37d834715fe5": [],
+  "adc24ddf-a692-424a-9019-c02fd0218093": [
+   "2026-12-09",
+   "2026-12-16"
+  ],
+  "0c1aba9d-c5a4-408b-bb9b-48ed215088d5": [
+   "2026-11-30",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-09",
+   "2026-12-10"
+  ],
+  "93a95b19-4fa9-4c38-955d-09fa7e836f19": [
+   "2026-12-03",
+   "2026-12-10",
+   "2026-12-12",
+   "2026-12-17",
+   "2026-12-19"
+  ],
+  "cafefbd3-7483-4bb4-9540-a474ed3af7d2": [
+   "2026-12-04",
+   "2026-12-17",
+   "2026-12-18",
+   "2027-01-07",
+   "2027-01-08"
+  ]
+ },
+ "classes": [
+  {
+   "program": "groups",
+   "time": "10:00",
+   "ampm": "am",
+   "length": "60 min",
+   "title": "Rising Riders Group",
+   "ages": "Ages 6–12",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-06": 2,
+    "2026-12-13": 2
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111824"
+  },
+  {
+   "program": "groups",
+   "time": "11:30",
+   "ampm": "am",
+   "length": "60 min",
+   "title": "Academy Group",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-06": 2,
+    "2026-12-13": 1
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111825"
+  },
+  {
+   "program": "groups",
+   "time": "5:10",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Group / Split Riding Lesson",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-11-30": "full"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/1988971"
+  },
+  {
+   "program": "groups",
+   "time": "3:00",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Group / Split Riding Lesson",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-01": 1
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2083265"
+  },
+  {
+   "program": "groups",
+   "time": "4:00",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Performance Group",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-01": "full"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/1984830"
+  },
+  {
+   "program": "groups",
+   "time": "4:00",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Performance Group",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-08": "full",
+    "2026-12-15": "full",
+    "2026-12-22": "full",
+    "2026-12-29": 1
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111764"
+  },
+  {
+   "program": "groups",
+   "time": "2:00",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Group / Split Riding Lesson",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-03": 2
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2031744"
+  },
+  {
+   "program": "groups",
+   "time": "4:30",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Rising Riders Group",
+   "ages": "Ages 6–12",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-03": "full"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/1982650"
+  },
+  {
+   "program": "groups",
+   "time": "4:10",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Academy Group",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-10": "full",
+    "2026-12-17": 1
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111775"
+  },
+  {
+   "program": "groups",
+   "time": "6:00",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Rising Riders Group",
+   "ages": "Ages 6–12",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-04": "full"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/1972109"
+  },
+  {
+   "program": "groups",
+   "time": "4:00",
+   "ampm": "pm",
+   "length": "90 min",
+   "title": "Academy Group",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$75",
+   "sessions": {
+    "2026-12-11": "open"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111817"
+  },
+  {
+   "program": "groups",
+   "time": "1:30",
+   "ampm": "pm",
+   "length": "90 min",
+   "title": "Academy Group",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$75",
+   "sessions": {
+    "2026-12-18": "full"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111817"
+  },
+  {
+   "program": "groups",
+   "time": "10:10",
+   "ampm": "am",
+   "length": "60 min",
+   "title": "Academy Group",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-12": "open",
+    "2026-12-19": "open",
+    "2027-01-02": "open"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111828"
+  },
+  {
+   "program": "groups",
+   "time": "11:30",
+   "ampm": "am",
+   "length": "60 min",
+   "title": "Academy Group",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-05": "full",
+    "2026-12-12": "full",
+    "2026-12-19": "full"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/1973816"
+  },
+  {
+   "program": "groups",
+   "time": "1:00",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Performance Group",
+   "ages": "Ages 6–18",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$65",
+   "sessions": {
+    "2026-12-05": 2,
+    "2026-12-12": 2,
+    "2026-12-19": 2,
+    "2027-01-02": 2
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111826"
+  },
+  {
+   "program": "events_members",
+   "time": "3:00",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Santa at the Stables",
+   "ages": "All ages",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$35",
+   "sessions": {
+    "2026-12-05": "open"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096802",
+   "tag": "Members only"
+  },
+  {
+   "program": "events_members",
+   "time": "11:00",
+   "ampm": "am",
+   "length": "11 am – 1:30 pm",
+   "title": "Holiday Horse & Family Photoshoots",
+   "ages": "All ages",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$65",
+   "sessions": {
+    "2026-12-06": "open"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096803",
+   "tag": "Members only"
+  },
+  {
+   "program": "events_open",
+   "time": "10:00",
+   "ampm": "am",
+   "length": "90 min",
+   "title": "Reindeer Rides",
+   "ages": "Ages 3–10",
+   "where": "My Little Farmer Durham · 8794 NC-751",
+   "price": "$40",
+   "sessions": {
+    "2026-12-13": "open",
+    "2026-12-20": "open"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096786",
+   "tag": "Open to everyone",
+   "open": true
+  },
+  {
+   "program": "events_open",
+   "time": "1:00",
+   "ampm": "pm",
+   "length": "2 hours",
+   "title": "Reindeer Rides",
+   "ages": "Ages 3–10",
+   "where": "My Little Farmer Durham · 8794 NC-751",
+   "price": "$40",
+   "sessions": {
+    "2026-12-13": "open",
+    "2026-12-20": "open"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096787",
+   "tag": "Open to everyone",
+   "open": true
+  },
+  {
+   "program": "events_open",
+   "time": "11:00",
+   "ampm": "am",
+   "length": "11 am – 2 pm",
+   "title": "Minis & Marshmallows",
+   "ages": "Ages 3–10",
+   "where": "My Little Farmer Durham · 8794 NC-751",
+   "price": "$35",
+   "sessions": {
+    "2026-12-29": "open"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096810",
+   "tag": "Open to everyone",
+   "open": true
+  },
+  {
+   "program": "events_open",
+   "time": "11:00",
+   "ampm": "am",
+   "length": "11 am – 2 pm",
+   "title": "Minis & Marshmallows",
+   "ages": "Ages 3–10",
+   "where": "My Little Farmer Durham · 8794 NC-751",
+   "price": "$35",
+   "sessions": {
+    "2026-12-30": "open"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096809",
+   "tag": "Open to everyone",
+   "open": true
+  }
+ ]
+}
