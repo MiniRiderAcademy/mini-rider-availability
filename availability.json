@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T12:51-05:00",
- "updated_label": "November 29, 2026 at 12:51 pm",
+ "updated": "2026-11-30T08:45-05:00",
+ "updated_label": "November 30, 2026 at 8:45 am",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
    "2026-12-02",
@@ -67,8 +67,8 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$60",
    "sessions": {
-    "2026-12-06": 2,
-    "2026-12-13": 2
+    "2026-12-06": "full",
+    "2026-12-13": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111824"
   },
@@ -83,7 +83,7 @@
    "price": "$60",
    "sessions": {
     "2026-12-06": 2,
-    "2026-12-13": 1
+    "2026-12-13": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111825"
   },
@@ -200,7 +200,7 @@
    "price": "$60",
    "sessions": {
     "2026-12-10": "full",
-    "2026-12-17": 1
+    "2026-12-17": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111775"
   },
@@ -215,6 +215,20 @@
    "price": "$60",
    "sessions": {
     "2026-12-04": "full"
+   },
+   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/1972109"
+  },
+  {
+   "program": "groups",
+   "time": "3:00",
+   "ampm": "pm",
+   "length": "60 min",
+   "title": "Rising Riders Group",
+   "ages": "Ages 6–12",
+   "where": "Timber Run · 866 O'Kelly Chapel Rd",
+   "price": "$60",
+   "sessions": {
+    "2026-12-11": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/1972109"
   },
@@ -256,8 +270,8 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$60",
    "sessions": {
-    "2026-12-12": "open",
-    "2026-12-19": "open",
+    "2026-12-12": 2,
+    "2026-12-19": 1,
     "2027-01-02": "open"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111828"
@@ -291,7 +305,7 @@
     "2026-12-05": 2,
     "2026-12-12": 2,
     "2026-12-19": 2,
-    "2027-01-02": 2
+    "2027-01-02": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111826"
   },
