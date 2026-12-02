@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T12:51-05:00",
- "updated_label": "December 1, 2026 at 12:51 pm",
+ "updated": "2026-12-02T08:51-05:00",
+ "updated_label": "December 2, 2026 at 8:51 am",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
    "2026-12-02",
@@ -19,12 +19,10 @@
   ],
   "20751365-5bca-4f87-97a9-a365c0b04052": [
    "2026-12-02",
-   "2026-12-03",
    "2026-12-06",
    "2026-12-09",
    "2026-12-10",
    "2026-12-16",
-   "2026-12-17",
    "2027-01-06",
    "2027-01-07",
    "2027-01-10"
@@ -46,9 +44,7 @@
    "2026-12-19"
   ],
   "cafefbd3-7483-4bb4-9540-a474ed3af7d2": [
-   "2026-12-04",
    "2026-12-17",
-   "2026-12-18",
    "2027-01-07",
    "2027-01-08"
   ]
@@ -111,34 +107,6 @@
     "2026-12-20": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2123485"
-  },
-  {
-   "program": "groups",
-   "time": "3:00",
-   "ampm": "pm",
-   "length": "60 min",
-   "title": "Group / Split Riding Lesson",
-   "ages": "Ages 6–18",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$60",
-   "sessions": {
-    "2026-12-01": 1
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2083265"
-  },
-  {
-   "program": "groups",
-   "time": "4:00",
-   "ampm": "pm",
-   "length": "60 min",
-   "title": "Performance Group",
-   "ages": "Ages 6–18",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$60",
-   "sessions": {
-    "2026-12-01": "full"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/1984830"
   },
   {
    "program": "groups",
@@ -283,7 +251,7 @@
    "sessions": {
     "2026-12-12": "full",
     "2026-12-19": "full",
-    "2027-01-02": "open"
+    "2027-01-02": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111828"
   },
@@ -313,10 +281,10 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$65",
    "sessions": {
-    "2026-12-05": 1,
+    "2026-12-05": "full",
     "2026-12-12": 1,
     "2026-12-19": 2,
-    "2027-01-02": "full"
+    "2027-01-02": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111826"
   },
