@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:51-05:00",
- "updated_label": "December 2, 2026 at 12:51 pm",
+ "updated": "2026-12-03T10:16-05:00",
+ "updated_label": "December 3, 2026 at 10:16 am",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
    "2026-12-03",
@@ -34,7 +34,6 @@
    "2026-12-09"
   ],
   "93a95b19-4fa9-4c38-955d-09fa7e836f19": [
-   "2026-12-03",
    "2026-12-10",
    "2026-12-12",
    "2026-12-17",
@@ -124,20 +123,6 @@
   },
   {
    "program": "groups",
-   "time": "2:00",
-   "ampm": "pm",
-   "length": "60 min",
-   "title": "Group / Split Riding Lesson",
-   "ages": "Ages 6–18",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$60",
-   "sessions": {
-    "2026-12-03": 2
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2031744"
-  },
-  {
-   "program": "groups",
    "time": "4:30",
    "ampm": "pm",
    "length": "60 min",
@@ -182,9 +167,9 @@
   },
   {
    "program": "groups",
-   "time": "6:00",
+   "time": "4:30",
    "ampm": "pm",
-   "length": "60 min",
+   "length": "45 min",
    "title": "Rising Riders Group",
    "ages": "Ages 6–12",
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
