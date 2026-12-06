@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T12:50-05:00",
- "updated_label": "December 4, 2026 at 12:50 pm",
+ "updated": "2026-12-06T04:31-05:00",
+ "updated_label": "December 6, 2026 at 4:31 am",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
    "2026-12-06",
@@ -39,8 +39,7 @@
    "2026-12-19"
   ],
   "cafefbd3-7483-4bb4-9540-a474ed3af7d2": [
-   "2027-01-07",
-   "2027-01-08"
+   "2027-01-07"
   ]
  },
  "classes": [
@@ -151,20 +150,6 @@
   },
   {
    "program": "groups",
-   "time": "4:30",
-   "ampm": "pm",
-   "length": "45 min",
-   "title": "Rising Riders Group",
-   "ages": "Ages 6–12",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$60",
-   "sessions": {
-    "2026-12-04": "full"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/1972109"
-  },
-  {
-   "program": "groups",
    "time": "3:00",
    "ampm": "pm",
    "length": "60 min",
@@ -231,7 +216,6 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$60",
    "sessions": {
-    "2026-12-05": "full",
     "2026-12-12": "full",
     "2026-12-19": "full"
    },
@@ -247,27 +231,11 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$65",
    "sessions": {
-    "2026-12-05": "full",
     "2026-12-12": 1,
     "2026-12-19": 2,
     "2027-01-02": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111826"
-  },
-  {
-   "program": "events_members",
-   "time": "3:00",
-   "ampm": "pm",
-   "length": "60 min",
-   "title": "Santa at the Stables",
-   "ages": "All ages",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$35",
-   "sessions": {
-    "2026-12-05": "open"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096802",
-   "tag": "Members only"
   },
   {
    "program": "events_members",

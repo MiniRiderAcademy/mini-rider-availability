@@ -15,7 +15,7 @@ INSTRUCTORS = {
   "adc24ddf-a692-424a-9019-c02fd0218093": ["2026-12-09","2026-12-16"],  # Lindsey Equestrian Club
   "0c1aba9d-c5a4-408b-bb9b-48ed215088d5": ["2026-12-09"],  # Anna
   "93a95b19-4fa9-4c38-955d-09fa7e836f19": ["2026-12-10","2026-12-12","2026-12-17","2026-12-19"],  # Alternate Instructor
-  "cafefbd3-7483-4bb4-9540-a474ed3af7d2": ["2027-01-07","2027-01-08"],  # Sheltyn Equestrian Club
+  "cafefbd3-7483-4bb4-9540-a474ed3af7d2": ["2027-01-07"],  # Sheltyn Equestrian Club
 }
 # Classes & events. program: "groups" | "events_open" (open to everyone) | "events_members"
 # sessions: {date: "open" | spots-left number | "full"}
@@ -34,14 +34,12 @@ CLASSES = [
   g("4:00","pm",PF,"Ages 6–18","$60",{"2026-12-08":"full","2026-12-15":"full","2026-12-22":"full","2026-12-29":1},"2111764"),
   g("3:00","pm",AC,"Ages 6–18","$60",{"2026-12-10":1,"2026-12-17":1},"2119856"),
   g("4:10","pm",AC,"Ages 6–18","$60",{"2026-12-10":"full","2026-12-17":"full"},"2111775"),
-  g("4:30","pm",RR,"Ages 6–12","$60",{"2026-12-04":"full"},"1972109",length="45 min"),
   g("3:00","pm",RR,"Ages 6–12","$60",{"2026-12-11":"full"},"1972109"),
   g("4:00","pm",AC,"Ages 6–18","$75",{"2026-12-11":1},"2111817",length="90 min"),
   g("1:30","pm",AC,"Ages 6–18","$75",{"2026-12-18":"full"},"2111817",length="90 min"),
   g("10:10","am",AC,"Ages 6–18","$60",{"2026-12-12":"full","2026-12-19":"full","2027-01-02":"full"},"2111828"),
-  g("11:30","am",AC,"Ages 6–18","$60",{"2026-12-05":"full","2026-12-12":"full","2026-12-19":"full"},"1973816"),
-  g("1:00","pm",AC,"Ages 6–18","$65",{"2026-12-05":"full","2026-12-12":1,"2026-12-19":2,"2027-01-02":1},"2111826"),
-  ev("events_members","3:00","pm","60 min","Santa at the Stables","All ages",TR,"$35",{"2026-12-05":"open"},"2096802"),
+  g("11:30","am",AC,"Ages 6–18","$60",{"2026-12-12":"full","2026-12-19":"full"},"1973816"),
+  g("1:00","pm",AC,"Ages 6–18","$65",{"2026-12-12":1,"2026-12-19":2,"2027-01-02":1},"2111826"),
   ev("events_members","11:00","am","11 am – 1:30 pm","Holiday Horse & Family Photoshoots","All ages",TR,"$65",{"2026-12-06":"open"},"2096803"),
   ev("events_open","10:00","am","90 min","Reindeer Rides","Ages 3–10",MLF,"$40",{"2026-12-13":"open","2026-12-20":"open"},"2096786"),
   ev("events_open","1:00","pm","2 hours","Reindeer Rides","Ages 3–10",MLF,"$40",{"2026-12-13":"open","2026-12-20":"open"},"2096787"),
