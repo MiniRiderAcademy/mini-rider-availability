@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-06T04:31-05:00",
- "updated_label": "December 6, 2026 at 4:31 am",
+ "updated": "2026-12-06T14:52-05:00",
+ "updated_label": "December 6, 2026 at 2:52 pm",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
-   "2026-12-06",
    "2026-12-09",
    "2026-12-10",
    "2026-12-16",
@@ -16,8 +15,6 @@
    "2027-01-10"
   ],
   "20751365-5bca-4f87-97a9-a365c0b04052": [
-   "2026-12-06",
-   "2026-12-09",
    "2026-12-10",
    "2026-12-16",
    "2027-01-06",
@@ -53,7 +50,6 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$60",
    "sessions": {
-    "2026-12-06": "full",
     "2026-12-13": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111824"
@@ -68,7 +64,6 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$60",
    "sessions": {
-    "2026-12-06": "full",
     "2026-12-13": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111825"
@@ -236,21 +231,6 @@
     "2027-01-02": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111826"
-  },
-  {
-   "program": "events_members",
-   "time": "11:00",
-   "ampm": "am",
-   "length": "11 am – 1:30 pm",
-   "title": "Holiday Horse & Family Photoshoots",
-   "ages": "All ages",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$65",
-   "sessions": {
-    "2026-12-06": "open"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096803",
-   "tag": "Members only"
   },
   {
    "program": "events_open",
