@@ -9,11 +9,11 @@ MLF = "My Little Farmer Durham · 8794 NC-751"
 # ===== SNAPSHOT (from Sawyer) =====
 # Private lessons: open dates per Sawyer appointment listing (its id is the end of the booking link)
 INSTRUCTORS = {
-  "4798accd-5e91-47c9-af54-1035dd91f55f": ["2026-12-09","2026-12-10","2026-12-16","2026-12-17","2026-12-29","2026-12-30","2027-01-03","2027-01-06","2027-01-07","2027-01-10"],  # Sarah lead-line
+  "4798accd-5e91-47c9-af54-1035dd91f55f": ["2026-12-10","2026-12-16","2026-12-17","2026-12-29","2026-12-30","2027-01-03","2027-01-06","2027-01-07","2027-01-10"],  # Sarah lead-line
   "20751365-5bca-4f87-97a9-a365c0b04052": ["2026-12-10","2026-12-16","2027-01-06","2027-01-07","2027-01-10"],  # Sheltyn lead-line
   "bde2bc02-7669-458c-a448-37d834715fe5": [],  # Lindsey lead-line
-  "adc24ddf-a692-424a-9019-c02fd0218093": ["2026-12-09","2026-12-16"],  # Lindsey Equestrian Club
-  "0c1aba9d-c5a4-408b-bb9b-48ed215088d5": ["2026-12-09"],  # Anna
+  "adc24ddf-a692-424a-9019-c02fd0218093": ["2026-12-16"],  # Lindsey Equestrian Club
+  "0c1aba9d-c5a4-408b-bb9b-48ed215088d5": [],  # Anna
   "93a95b19-4fa9-4c38-955d-09fa7e836f19": ["2026-12-10","2026-12-17"],  # Alternate Instructor
   "cafefbd3-7483-4bb4-9540-a474ed3af7d2": ["2027-01-07"],  # Sheltyn Equestrian Club
 }
