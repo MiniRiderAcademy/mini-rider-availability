@@ -14,7 +14,7 @@ INSTRUCTORS = {
   "bde2bc02-7669-458c-a448-37d834715fe5": [],  # Lindsey lead-line
   "adc24ddf-a692-424a-9019-c02fd0218093": ["2026-12-16"],  # Lindsey Equestrian Club
   "0c1aba9d-c5a4-408b-bb9b-48ed215088d5": [],  # Anna
-  "93a95b19-4fa9-4c38-955d-09fa7e836f19": ["2026-12-10","2026-12-17"],  # Alternate Instructor
+  "93a95b19-4fa9-4c38-955d-09fa7e836f19": ["2026-12-17"],  # Alternate Instructor
   "cafefbd3-7483-4bb4-9540-a474ed3af7d2": ["2027-01-07"],  # Sheltyn Equestrian Club
 }
 # Classes & events. program: "groups" | "events_open" (open to everyone) | "events_members"
