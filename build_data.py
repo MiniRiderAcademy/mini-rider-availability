@@ -16,6 +16,7 @@ INSTRUCTORS = {
   "0c1aba9d-c5a4-408b-bb9b-48ed215088d5": [],  # Anna
   "93a95b19-4fa9-4c38-955d-09fa7e836f19": ["2026-12-17"],  # Alternate Instructor
   "cafefbd3-7483-4bb4-9540-a474ed3af7d2": ["2027-01-07","2027-01-15","2027-01-21","2027-01-28","2027-01-29","2027-02-18","2027-02-19","2027-02-25","2027-02-26"],  # Sheltyn Equestrian Club
+  "1094a39a-66c1-4c28-9ee5-3df8fea66186": ["2027-01-02","2027-01-09","2027-01-23","2027-01-30","2027-02-13","2027-02-20","2027-02-27"],  # Anastasia (Ana) Equestrian Club
 }
 # Classes & events. program: "groups" | "events_open" (open to everyone) | "events_members"
 # sessions: {date: "open" | spots-left number | "full"}
