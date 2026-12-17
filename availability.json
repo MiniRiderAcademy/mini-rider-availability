@@ -12,7 +12,6 @@
    "2027-01-10"
   ],
   "20751365-5bca-4f87-97a9-a365c0b04052": [
-   "2026-12-17",
    "2026-12-18",
    "2027-01-06",
    "2027-01-08",
@@ -72,9 +71,7 @@
    "2027-02-27"
   ],
   "0c1aba9d-c5a4-408b-bb9b-48ed215088d5": [],
-  "93a95b19-4fa9-4c38-955d-09fa7e836f19": [
-   "2026-12-17"
-  ],
+  "93a95b19-4fa9-4c38-955d-09fa7e836f19": [],
   "cafefbd3-7483-4bb4-9540-a474ed3af7d2": [
    "2027-01-07",
    "2027-01-15",
@@ -394,7 +391,7 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$65",
    "sessions": {
-    "2026-12-21": 2
+    "2026-12-21": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145481"
   },
@@ -422,7 +419,7 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$65",
    "sessions": {
-    "2026-12-30": 2
+    "2026-12-30": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145526"
   },
