@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T12:50-05:00",
- "updated_label": "December 19, 2026 at 12:50 pm",
+ "updated": "2026-12-20T13:41-05:00",
+ "updated_label": "December 20, 2026 at 1:41 pm",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
    "2026-12-29",
@@ -97,34 +97,6 @@
   ]
  },
  "classes": [
-  {
-   "program": "groups",
-   "time": "10:00",
-   "ampm": "am",
-   "length": "60 min",
-   "title": "Rising Riders Group",
-   "ages": "Ages 6–12",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$65",
-   "sessions": {
-    "2026-12-20": 2
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2123482"
-  },
-  {
-   "program": "groups",
-   "time": "11:30",
-   "ampm": "am",
-   "length": "60 min",
-   "title": "Rising Riders Group",
-   "ages": "Ages 6–12",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$65",
-   "sessions": {
-    "2026-12-20": "full"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2123485"
-  },
   {
    "program": "groups",
    "time": "10:00",
@@ -294,7 +266,6 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$65",
    "sessions": {
-    "2026-12-19": "full",
     "2027-01-02": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111826"
@@ -393,38 +364,6 @@
     "2027-02-27": 2
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145565"
-  },
-  {
-   "program": "events_open",
-   "time": "10:00",
-   "ampm": "am",
-   "length": "90 min",
-   "title": "Reindeer Rides",
-   "ages": "Ages 3–10",
-   "where": "My Little Farmer Durham · 8794 NC-751",
-   "price": "$40",
-   "sessions": {
-    "2026-12-20": "open"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096786",
-   "tag": "Open to everyone",
-   "open": true
-  },
-  {
-   "program": "events_open",
-   "time": "1:00",
-   "ampm": "pm",
-   "length": "2 hours",
-   "title": "Reindeer Rides",
-   "ages": "Ages 3–10",
-   "where": "My Little Farmer Durham · 8794 NC-751",
-   "price": "$40",
-   "sessions": {
-    "2026-12-20": "open"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096787",
-   "tag": "Open to everyone",
-   "open": true
   },
   {
    "program": "events_open",
