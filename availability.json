@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T08:46-05:00",
- "updated_label": "December 26, 2026 at 8:46 am",
+ "updated": "2026-12-26T13:04-05:00",
+ "updated_label": "December 26, 2026 at 1:04 pm",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
    "2026-12-29",
@@ -149,7 +149,7 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$65",
    "sessions": {
-    "2026-12-31": 1
+    "2026-12-31": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145542"
   },
@@ -206,20 +206,6 @@
     "2026-12-29": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2111764"
-  },
-  {
-   "program": "groups",
-   "time": "11:30",
-   "ampm": "am",
-   "length": "60 min",
-   "title": "Performance Group",
-   "ages": "Ages 6–18",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$65",
-   "sessions": {
-    "2026-12-29": 2
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145516"
   },
   {
    "program": "groups",
