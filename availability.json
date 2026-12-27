@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T13:04-05:00",
- "updated_label": "December 26, 2026 at 1:04 pm",
+ "updated": "2026-12-27T09:20-05:00",
+ "updated_label": "December 27, 2026 at 9:20 am",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
    "2026-12-29",
@@ -362,7 +362,7 @@
    "where": "My Little Farmer Durham · 8794 NC-751",
    "price": "$35",
    "sessions": {
-    "2026-12-30": "open"
+    "2026-12-30": 2
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096809",
    "tag": "Open to everyone",
