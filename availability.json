@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T13:03-05:00",
- "updated_label": "December 27, 2026 at 1:03 pm",
+ "updated": "2026-12-28T16:04-05:00",
+ "updated_label": "December 28, 2026 at 4:04 pm",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
    "2026-12-29",
@@ -97,20 +97,6 @@
   ]
  },
  "classes": [
-  {
-   "program": "groups",
-   "time": "10:00",
-   "ampm": "am",
-   "length": "60 min",
-   "title": "Rising Riders Group",
-   "ages": "Ages 6–12",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$65",
-   "sessions": {
-    "2026-12-28": "full"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145484"
-  },
   {
    "program": "groups",
    "time": "10:00",
@@ -265,20 +251,6 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$65",
    "sessions": {
-    "2026-12-28": "full"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145512"
-  },
-  {
-   "program": "groups",
-   "time": "11:30",
-   "ampm": "am",
-   "length": "60 min",
-   "title": "Academy Group",
-   "ages": "Ages 6–18",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$65",
-   "sessions": {
     "2026-12-30": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145526"
@@ -362,7 +334,7 @@
    "where": "My Little Farmer Durham · 8794 NC-751",
    "price": "$35",
    "sessions": {
-    "2026-12-30": 2
+    "2026-12-30": 1
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096809",
    "tag": "Open to everyone",
