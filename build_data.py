@@ -29,7 +29,7 @@ def ev(program, time, ampm, length, title, ages, where, price, sessions, set_id)
     return d
 RR, AC, PF = "Rising Riders Group", "Academy Group", "Performance Group"
 CLASSES = [
-  g("10:00","am",RR,"Ages 6–12","$65",{"2026-12-29":"full"},"2145490"),
+  g("10:00","am",RR,"Ages 6–12","$65",{"2026-12-29":1},"2145490"),
   g("10:00","am",RR,"Ages 6–12","$65",{"2026-12-30":1},"2145499"),
   g("10:00","am",RR,"Ages 6–12","$65",{"2026-12-31":"full"},"2145542"),
   g("10:00","am",RR,"Ages 6–12","$60",{"2027-01-03":2,"2027-01-24":1,"2027-01-31":"open","2027-02-07":1,"2027-02-14":"open","2027-02-21":"open","2027-02-28":"open"},"2145567"),
