@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-29T08:04-05:00",
- "updated_label": "December 29, 2026 at 8:04 am",
+ "updated": "2026-12-29T14:35-05:00",
+ "updated_label": "December 29, 2026 at 2:35 pm",
  "instructors": {
   "4798accd-5e91-47c9-af54-1035dd91f55f": [
-   "2026-12-29",
    "2026-12-30",
    "2027-01-03",
    "2027-01-07"
@@ -107,21 +106,7 @@
    "where": "Timber Run · 866 O'Kelly Chapel Rd",
    "price": "$65",
    "sessions": {
-    "2026-12-29": 1
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145490"
-  },
-  {
-   "program": "groups",
-   "time": "10:00",
-   "ampm": "am",
-   "length": "60 min",
-   "title": "Rising Riders Group",
-   "ages": "Ages 6–12",
-   "where": "Timber Run · 866 O'Kelly Chapel Rd",
-   "price": "$65",
-   "sessions": {
-    "2026-12-30": 1
+    "2026-12-30": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2145499"
   },
@@ -318,23 +303,7 @@
    "where": "My Little Farmer Durham · 8794 NC-751",
    "price": "$35",
    "sessions": {
-    "2026-12-29": "open"
-   },
-   "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096810",
-   "tag": "Open to everyone",
-   "open": true
-  },
-  {
-   "program": "events_open",
-   "time": "11:00",
-   "ampm": "am",
-   "length": "60 min",
-   "title": "Minis & Marshmallows",
-   "ages": "Ages 3–10",
-   "where": "My Little Farmer Durham · 8794 NC-751",
-   "price": "$35",
-   "sessions": {
-    "2026-12-30": 1
+    "2026-12-30": "full"
    },
    "link": "https://www.hisawyer.com/mini-rider-academy/schedules/activity-set/2096809",
    "tag": "Open to everyone",
